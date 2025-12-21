@@ -101,6 +101,10 @@ Joueur joueurMinVictoires = Collections.min(joueurs);
         System.out.println(joueurMinVictoires);
  ```
 
+#### Résultat obtenu : 
+Celui qui a remporté le moins de victoires :
+Joueur [numero=103, nom=FERT, pays=France, nbVictoires=18]
+
 #### 2.3– Compléter le code de la méthode main() dans le but de trier dans l'ordre croissant (critère de tri : nombre de victoires) puis d'afficher (après la phase de tri) la liste des joueurs. Compiler et exécuter le programme. Vérifier les résultats obtenus.
 
 ```java
@@ -111,6 +115,33 @@ Joueur joueurMinVictoires = Collections.min(joueurs);
             System.out.println(joueur);
         }
   ```
+
+#### Résultat obtenu : 
+
+Liste des joueurs :
+Joueur [numero=101, nom=BRAAS, pays=France, nbVictoires=25]
+Joueur [numero=102, nom=DARBOE, pays=France, nbVictoires=30]
+Joueur [numero=103, nom=FERT, pays=France, nbVictoires=18]
+Joueur [numero=104, nom=GAMBO, pays=France, nbVictoires=28]
+Joueur [numero=105, nom=LUCINA, pays=France, nbVictoires=33]
+Joueur [numero=107, nom=MEHDAOUI, pays=France, nbVictoires=27]
+Joueur [numero=108, nom=VICENTE, pays=France, nbVictoires=37]
+Joueur [numero=109, nom=MELLAJI, pays=France, nbVictoires=18]
+Joueur [numero=111, nom=SIF, pays=France, nbVictoires=25]
+
+Celui qui a remporté le moins de victoires :
+Joueur [numero=103, nom=FERT, pays=France, nbVictoires=18]
+
+Liste triée des joueurs :
+Joueur [numero=103, nom=FERT, pays=France, nbVictoires=18]
+Joueur [numero=109, nom=MELLAJI, pays=France, nbVictoires=18]
+Joueur [numero=101, nom=BRAAS, pays=France, nbVictoires=25]
+Joueur [numero=111, nom=SIF, pays=France, nbVictoires=25]
+Joueur [numero=107, nom=MEHDAOUI, pays=France, nbVictoires=27]
+Joueur [numero=104, nom=GAMBO, pays=France, nbVictoires=28]
+Joueur [numero=102, nom=DARBOE, pays=France, nbVictoires=30]
+Joueur [numero=105, nom=LUCINA, pays=France, nbVictoires=33]
+Joueur [numero=108, nom=VICENTE, pays=France, nbVictoires=37]
 
 
 #### 2.4– Créer le projet B2GNSAlgo22 ainsi que le package fr.gns.app, puis importer les classes Joueur, ComparateurNbVictoires et AppTrierParNbVictoires.
