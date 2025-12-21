@@ -1,7 +1,5 @@
 # B2-PO-Java-TD-Collections-et-algorithmes
 
-# Java TD - Collections et algorithmes
-
   
   
   
